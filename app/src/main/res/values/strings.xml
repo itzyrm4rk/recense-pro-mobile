@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Recense Pro</string>
+
+    <!-- Écran principal -->
+    <string name="titre_accueil">Recense Pro</string>
+    <string name="btn_localisations">Localisations</string>
+    <string name="btn_statistiques">Stats régions</string>
+    <string name="hint_recherche_nom">Rechercher par nom</string>
+    <string name="btn_ok">OK</string>
+    <string name="aucune_personne">Aucune personne trouvée</string>
+    <string name="fab_se_recenser">Se recenser</string>
+
+    <!-- Écran Localisations -->
+    <string name="titre_localisations">Localisations</string>
+    <string name="hint_region">Région (ex. Sud)</string>
+    <string name="hint_departement">Département (ex. Mvila)</string>
+    <string name="hint_arrondissement">Arrondissement (ex. Ebolowa 1er)</string>
+    <string name="hint_quartier">Quartier (ex. Nko\'ovos)</string>
+    <string name="btn_ajouter_localisation">Ajouter la localisation</string>
+    <string name="astuce_localisations">Toucher pour voir les recensés • Appui long pour supprimer</string>
+    <string name="msg_champs_obligatoires">Tous les champs sont obligatoires</string>
+    <string name="msg_champ_obligatoire">Ce champ est obligatoire</string>
+    <string name="msg_localisation_ajoutee">Localisation ajoutée (id %1$d)</string>
+    <string name="titre_supprimer_localisation">Supprimer la localisation</string>
+    <string name="msg_confirmer_suppr_localisation">Supprimer %1$s ?</string>
+    <string name="msg_localisation_supprimee">Localisation supprimée</string>
+
+    <!-- Formulaire Personne -->
+    <string name="titre_recensement">Recensement</string>
+    <string name="titre_modifier_fiche">Modifier la fiche</string>
+    <string name="hint_cni">Numéro de CNI</string>
+    <string name="hint_nom">Nom</string>
+    <string name="hint_prenom">Prénom</string>
+    <string name="hint_date_naissance">Date de naissance (toucher pour choisir)</string>
+    <string name="label_sexe">Sexe</string>
+    <string name="sexe_masculin">Masculin</string>
+    <string name="sexe_feminin">Féminin</string>
+    <string name="hint_telephone">Téléphone (9 chiffres, ex. 677112233)</string>
+    <string name="hint_profession">Profession</string>
+    <string name="label_situation">Situation matrimoniale</string>
+    <string name="hint_enfants">Nombre d\'enfants</string>
+    <string name="label_localisation">Localisation</string>
+    <string name="btn_me_recenser">Me recenser</string>
+    <string name="btn_enregistrer_modifs">Enregistrer les modifications</string>
+    <string name="msg_creer_localisation_abord">Créez d\'abord une localisation</string>
+    <string name="msg_choisir_localisation">Choisissez une localisation</string>
+    <string name="msg_recensement_enregistre">Recensement enregistré</string>
+    <string name="msg_fiche_modifiee">Fiche modifiée</string>
+    <string name="titre_erreur_enregistrement">Impossible d\'enregistrer</string>
+
+    <!-- Écran Détail -->
+    <string name="btn_modifier">Modifier</string>
+    <string name="btn_supprimer">Supprimer</string>
+    <string name="btn_annuler">Annuler</string>
+    <string name="titre_supprimer_fiche">Supprimer la fiche</string>
+    <string name="msg_confirmer_suppr_fiche">Cette action est définitive. Continuer ?</string>
+    <string name="msg_fiche_supprimee">Fiche supprimée</string>
+
+    <!-- Écran Statistiques par région (Travail personnel) -->
+    <string name="titre_statistiques">Statistiques par région</string>
+    <string name="sous_titre_statistiques">Répartition des citoyens recensés sur les 10 régions du Cameroun</string>
+    <string name="btn_actualiser">Actualiser</string>
+    <string name="format_total_recenses">Total recensé : %1$d citoyen(s)</string>
+    <string name="format_nombre_recenses">%1$d recensé(s)</string>
+
+    <!-- Écran Personnes d'une localisation (Bonus) -->
+    <string name="titre_personnes_localisation">Habitants de la localisation</string>
+    <string name="aucune_personne_localisation">Aucune personne recensée dans cette localisation</string>
+
+    <!-- Réseau -->
+    <string name="erreur_serveur_injoignable">Serveur injoignable : %1$s</string>
+</resources>
