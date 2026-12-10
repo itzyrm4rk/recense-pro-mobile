@@ -11,8 +11,9 @@ Application mobile Android développée en **Java** consommant l'API REST Spring
 - **Backend Spring Boot `recense-pro`** démarré sur le port **`8009`** avec MySQL actif
 
 ### Adresse de l'API utilisée (`RetrofitClient.java`)
+- **Téléphone physique en USB (configuration actuelle) :** `http://127.0.0.1:8009/` avec `adb reverse tcp:8009 tcp:8009`
 - **Émulateur Android :** `http://10.0.2.2:8009/` (`10.0.2.2` pointe vers le `localhost` du PC)
-- **Téléphone physique :** remplacer `BASE_URL` dans `RetrofitClient.java` par `http://<IP_DU_PC>:8009/`
+- **Téléphone physique en Wi-Fi :** `http://<IP_DU_PC>:8009/` (ex. `http://192.168.1.169:8009/`)
 
 ---
 

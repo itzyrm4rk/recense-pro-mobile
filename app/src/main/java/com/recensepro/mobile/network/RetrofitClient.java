@@ -9,9 +9,9 @@ import retrofit2.converter.gson.GsonConverterFactory;
 
 public final class RetrofitClient {
 
-    // Émulateur : 10.0.2.2 = le localhost du PC.
-    // Téléphone réel : remplacer par l'IP du PC, ex. "http://192.168.1.20:8009/"
-    private static final String BASE_URL = "http://10.0.2.2:8009/";
+    // Téléphone physique en USB (avec : adb reverse tcp:8009 tcp:8009) : http://127.0.0.1:8009/
+    // Émulateur : http://10.0.2.2:8009/ | Wi-Fi : http://192.168.1.169:8009/
+    private static final String BASE_URL = "http://127.0.0.1:8009/";
 
     private static ApiService api;
 
