@@ -6,14 +6,14 @@ Application mobile Android développée en **Java** consommant l'API REST Spring
 
 ## Prérequis & Configuration
 
-- **Android Studio** (SDK Android `C:\Android\Sdk`, `compileSdk 35`, `minSdk 24`)
-- **JDK 17** (`C:\Program Files\Java\jdk-17`)
+- **Android Studio** (`compileSdk 35`, `minSdk 24`)
+- **JDK 17**
 - **Backend Spring Boot `recense-pro`** démarré sur le port **`8009`** avec MySQL actif
 
 ### Adresse de l'API utilisée (`RetrofitClient.java`)
 - **Téléphone physique en USB (configuration actuelle) :** `http://127.0.0.1:8009/` avec `adb reverse tcp:8009 tcp:8009`
 - **Émulateur Android :** `http://10.0.2.2:8009/` (`10.0.2.2` pointe vers le `localhost` du PC)
-- **Téléphone physique en Wi-Fi :** `http://<IP_DU_PC>:8009/` (ex. `http://192.168.1.169:8009/`)
+- **Téléphone physique en Wi-Fi :** `http://<IP_DU_PC>:8009/` (ex. `http://192.168.1.20:8009/`)
 
 ---
 
@@ -39,10 +39,10 @@ Application mobile Android développée en **Java** consommant l'API REST Spring
 ## Compilation & Tests unitaires
 
 ```powershell
-cd "C:\Users\MARC DIDIER\.gemini\antigravity\scratch\recense-pro-mobile"
-$env:JAVA_HOME = "C:\Program Files\Java\jdk-17"
+cd recense-pro-mobile
 .\gradlew.bat assembleDebug test
 ```
+*(Si `JAVA_HOME` n'est pas défini sur JDK 17, exécutez d'abord `$env:JAVA_HOME = "<chemin_vers_jdk_17>"`.)*
 
 ---
 
