@@ -9,3 +9,9 @@
 .externalNativeBuild
 .cxx
 local.properties
+.vscode/
+SUIVI_TACHES.md
+*.log
+hs_err_pid*
+replay_pid*
+Thumbs.db
